@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fairy Tail | Legendary Beasts Blog</title>
+    <style>
+        :root {
+            --guild-gold: #f39c12;
+            --fire-red: #e74c3c;
+            --dark-blue: #2c3e50;
+            --parchment: #f4f4f4;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            background-color: var(--parchment);
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.alphacoders.com/225/225573.jpg') center/cover;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+        .guild-logo {
+            width: 100px;
+            margin-bottom: 20px;
+            filter: drop-shadow(0 0 10px var(--guild-gold));
+        }
+        nav {
+            background: var(--dark-blue);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        nav a:hover { color: var(--guild-gold); }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            border-bottom: 3px solid var(--guild-gold);
+            display: inline-block;
+            margin-bottom: 40px;
+            left: 50%;
+            position: relative;
+            transform: translateX(-50%);
+        }
+        .character-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .char-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+        .char-card:hover { transform: translateY(-10px); }
+        .char-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+        .char-info { padding: 20px; }
+        .char-tag {
+            background: var(--fire-red);
+            color: white;
+            padding: 3px 10px;
+            border-radius: 5px;
+            font-size: 0.8rem;
+        }
+        footer {
+            background: var(--dark-blue);
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://upload.wikimedia.org/wikipedia/en/e/e1/FairyTailLogo.png" class="guild-logo" alt="Fairy Tail Logo">
+        <h1>Legendary Beasts: Fairy Tail Chronicles</h1>
+        <p>Exploring the Magic, Spirit, and Power of the Ishgar's strongest guild.</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#characters">Characters</a>
+        <a href="#lore">Lore</a>
+    </nav>
+
+    <div class="container" id="characters">
+        <h2 class="section-title">Major Characters</h2>
+        
+        <div class="character-grid">
+            <div class="char-card">
+                <img src="https://images5.alphacoders.com/606/606161.jpg" class="char-img" alt="Natsu Dragneel">
+                <div class="char-info">
+                    <span class="char-tag">Fire Dragon Slayer</span>
+                    <h3>Natsu Dragneel</h3>
+                    <p>The main protagonist and a wizard of the Fairy Tail Guild. Natsu is famous for his pink hair and signature scaly scarf. He wields <strong>Fire Dragon Slayer Magic</strong>, allowing him to eat fire to gain strength.</p>
+                </div>
+            </div>
+
+            <div class="char-card">
+                <img src="https://images3.alphacoders.com/214/214066.jpg" class="char-img" alt="Lucy Heartfilia">
+                <div class="char-info">
+                    <span class="char-tag">Celestial Spirit Mage</span>
+                    <h3>Lucy Heartfilia</h3>
+                    <p>A clever and determined Celestial Spirit Mage who dreams of writing a novel about her adventures. She summons powerful spirits from the Zodiac world using her golden keys.</p>
+                </div>
+            </div>
+
+            <div class="char-card">
+                <img src="https://images.alphacoders.com/182/182583.jpg" class="char-img" alt="Erza Scarlet">
+                <div class="char-info">
+                    <span class="char-tag">S-Class Mage</span>
+                    <h3>Erza "Titania" Scarlet</h3>
+                    <p>The strongest female wizard in Fairy Tail. Her magic, <strong>Requip: The Knight</strong>, allows her to swap armor and weapons instantly during battle, giving her over 100 different forms.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Legendary Beasts | Fairy Tail Fan Portal</p>
+    </footer>
+
+</body>
+</html>
